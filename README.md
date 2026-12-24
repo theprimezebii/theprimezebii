@@ -3,7 +3,7 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:05080f,45:002b18,100:00FF66&height=200&section=header&text=ZOHAIB%20MADNI&fontSize=56&fontColor=00FF66&fontAlignY=38&animation=twinkling&desc=%2F%2F%20ZOLF%20%C2%B7%20Offensive%20Security%20%C2%B7%20AI%20Red-Teaming%20%C2%B7%20Full-Stack%20Builder&descAlignY=63&descColor=00E5FF&descSize=16" width="100%" alt="Zohaib Madni Banner" />
 
   <a href="https://zohaibmadni.pages.dev/">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2500&pause=800&color=00E5FF&center=true&vCenter=true&width=760&lines=Building+MAPTA+AI+Red-Team+Agents+(GuardLoop);Cracking+TryHackMe+%26+Hack+The+Box+CTFs;Shipping+Next.js%2C+FastAPI+%26+Security+Tooling;BS+Software+Engineering+'27+%7C+CGPA+3.51+%7C+Rawalpindi%2C+PK" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2400&pause=700&color=00E5FF&center=true&vCenter=true&width=760&lines=GuardLoop+%E2%80%94+MAPTA+AI+Red+Team+Agent+(FYP);TryHackMe+%26+Hack+The+Box+CTF+Write-ups;Next.js+%C2%B7+FastAPI+%C2%B7+MongoDB+%C2%B7+Ollama;BS+Software+Engineering+'27+%7C+CGPA+3.51" alt="Typing SVG" />
   </a>
 
   <br/><br/>
@@ -12,7 +12,7 @@
     <img src="https://img.shields.io/badge/PORTFOLIO-zohaibmadni.pages.dev-00FF66?style=for-the-badge&logo=cloudflare&logoColor=000" alt="Portfolio" />
   </a>
   <a href="https://zohaibmadni.pages.dev/blog/writeups/tryhackme/advent-of-cyber-2026/side-quests/sq10-scaling-of-mt-ransummit">
-    <img src="https://img.shields.io/badge/LATEST_WRITE--UP-SQ10_Mt._Ransummit-00E5FF?style=for-the-badge&logo=tryhackme&logoColor=000" alt="Latest Writeup" />
+    <img src="https://img.shields.io/badge/WRITE--UP-SQ10_Mt._Ransummit-00E5FF?style=for-the-badge&logo=tryhackme&logoColor=000" alt="Latest Writeup" />
   </a>
   <a href="https://www.linkedin.com/in/zohaib-sec">
     <img src="https://img.shields.io/badge/LINKEDIN-zohaib--sec-0A66C2?style=for-the-badge&logo=linkedin&logoColor=fff" alt="LinkedIn" />
@@ -30,43 +30,38 @@
 
 <br/>
 
-<!-- ==================== IDENTITY MATRIX ==================== -->
-<table align="center" width="100%">
-  <tr>
-    <td width="54%" valign="top">
-      <pre>
-┌──(zolf@prime)-[~]
-└─$ whoami --verbose
+<!-- ==================== IDENTITY + PLATFORMS ==================== -->
+<div align="center">
+  <a href="https://tryhackme.com/p/z0lf">
+    <img src="https://img.shields.io/badge/TryHackMe-z0lf-212C42?style=for-the-badge&logo=tryhackme&logoColor=88CC14" alt="TryHackMe" />
+  </a>
+  <a href="https://profile.hackthebox.com/profile/019c5d50-87bd-73ed-9dd1-f65d52c10ea5">
+    <img src="https://img.shields.io/badge/HackTheBox-theprimezebii-111927?style=for-the-badge&logo=hackthebox&logoColor=9FEF00" alt="Hack The Box" />
+  </a>
+  <a href="https://pingmynetwork.com/profile/Z0lf">
+    <img src="https://img.shields.io/badge/PingMyNetwork-Z0lf-0d1117?style=for-the-badge&logo=radar&logoColor=00E5FF" alt="PingMyNetwork" />
+  </a>
+  <img src="https://img.shields.io/badge/UIIT_PMAS--AAUR-BSSE_'27_%C2%B7_3.51-0d1117?style=for-the-badge&logo=academia&logoColor=00FF66" alt="Degree" />
+  <img src="https://img.shields.io/badge/COMMUNITY-ZOLF_%2F%2F_NEXUS-0d1117?style=for-the-badge&logo=discord&logoColor=00E5FF" alt="Community" />
+</div>
 
-  alias      Zolf / theprimezebii
-  degree     BS Software Engineering '27 (3.51)
-  institute  UIIT, PMAS-AAUR · Rawalpindi
-  flagship   GuardLoop (MAPTA AI Red Team FYP)
-  community  ZOLF // NEXUS
-  status     Open to Security Roles &amp; VDPs
-      </pre>
-    </td>
-    <td width="46%" valign="top">
-      <h3><code>01 // PLATFORMS</code></h3>
-      <p>
-        <a href="https://tryhackme.com/p/z0lf">
-          <img src="https://img.shields.io/badge/TryHackMe-z0lf-212C42?style=for-the-badge&logo=tryhackme&logoColor=88CC14" alt="TryHackMe" />
-        </a>
-        <a href="https://profile.hackthebox.com/profile/019c5d50-87bd-73ed-9dd1-f65d52c10ea5">
-          <img src="https://img.shields.io/badge/HackTheBox-theprimezebii-111927?style=for-the-badge&logo=hackthebox&logoColor=9FEF00" alt="Hack The Box" />
-        </a>
-        <a href="https://pingmynetwork.com/profile/Z0lf">
-          <img src="https://img.shields.io/badge/PingMyNetwork-Z0lf-0d1117?style=for-the-badge&logo=radar&logoColor=00E5FF" alt="PingMyNetwork" />
-        </a>
-      </p>
-      <ul>
-        <li><b>AI Red-Teaming:</b> RAG + MITRE ATT&amp;CK + OODA</li>
-        <li><b>CTF Write-ups:</b> <a href="https://zohaibmadni.pages.dev/blog">zohaibmadni.pages.dev/blog</a></li>
-        <li><b>Focus:</b> Entry-level SOC / AppSec / VDPs</li>
-      </ul>
-    </td>
-  </tr>
-</table>
+<br/>
+
+<!-- ==================== GUARDLOOP ARCHITECTURE (VISUAL) ==================== -->
+## `01 // GUARDLOOP_OODA_PIPELINE`
+
+```mermaid
+flowchart LR
+    OBS["OBSERVE<br/>Target Scope & Recon"] --> ORI["ORIENT<br/>MITRE ATT&CK RAG"]
+    ORI --> DEC["DECIDE<br/>MAPTA Multi-Agent"]
+    DEC --> ACT["ACT<br/>Sandboxed Execution"]
+    ACT -->|Feedback Loop| OBS
+
+    style OBS fill:#0d1117,stroke:#00E5FF,color:#fff
+    style ORI fill:#0d1117,stroke:#00FF66,color:#00FF66
+    style DEC fill:#05080f,stroke:#00E5FF,color:#fff
+    style ACT fill:#0d1117,stroke:#FF6633,color:#fff
+```
 
 ---
 
@@ -76,15 +71,24 @@
   <tr>
     <td width="50%" valign="top">
       <h3>GuardLoop <code>FYP</code></h3>
-      <p>AI-based Red Team Agent built on <b>MAPTA</b> (Multi-Agent Planning, Technical &amp; Retrieval Architecture) with MITRE ATT&amp;CK RAG playbooks and an OODA execution loop.</p>
-      <p><code>React 19</code> <code>Vite</code> <code>ChromaDB</code> <code>Python</code></p>
+      <p><b>MAPTA</b> AI Red Team Agent · MITRE ATT&amp;CK RAG playbooks · OODA loop</p>
+      <p>
+        <img src="https://img.shields.io/badge/React_19-0d1117?style=flat-square&logo=react&logoColor=61DAFB" alt="React 19" />
+        <img src="https://img.shields.io/badge/Vite-0d1117?style=flat-square&logo=vite&logoColor=646CFF" alt="Vite" />
+        <img src="https://img.shields.io/badge/ChromaDB-0d1117?style=flat-square&logoColor=00FF66" alt="ChromaDB" />
+        <img src="https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=3776AB" alt="Python" />
+      </p>
       <a href="https://teamzerovanta.github.io/GuardLoop/"><img src="https://img.shields.io/badge/Live_Demo-00FF66?style=flat-square&logo=githubpages&logoColor=000" alt="Live"/></a>
       <a href="https://zohaibmadni.pages.dev/projects/guardloop"><img src="https://img.shields.io/badge/Case_Study-00E5FF?style=flat-square&logo=readthedocs&logoColor=000" alt="Case Study"/></a>
     </td>
     <td width="50%" valign="top">
       <h3>zolf-nexus</h3>
-      <p>Full-stack cybersecurity portfolio and nested CTF write-up hub (<code>/blog/writeups/...</code>) deployed on Vercel and reverse-proxied through Cloudflare Pages.</p>
-      <p><code>Next.js</code> <code>TypeScript</code> <code>MongoDB</code></p>
+      <p>Security portfolio &amp; nested CTF write-up hub via Cloudflare Pages</p>
+      <p>
+        <img src="https://img.shields.io/badge/Next.js-0d1117?style=flat-square&logo=nextdotjs&logoColor=fff" alt="Next.js" />
+        <img src="https://img.shields.io/badge/TypeScript-0d1117?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" />
+        <img src="https://img.shields.io/badge/MongoDB-0d1117?style=flat-square&logo=mongodb&logoColor=47A248" alt="MongoDB" />
+      </p>
       <a href="https://zohaibmadni.pages.dev/"><img src="https://img.shields.io/badge/Live_Site-00FF66?style=flat-square&logo=cloudflare&logoColor=000" alt="Live"/></a>
       <a href="https://zohaibmadni.pages.dev/blog"><img src="https://img.shields.io/badge/Write--ups-00E5FF?style=flat-square&logo=markdown&logoColor=000" alt="Write-ups"/></a>
     </td>
@@ -92,14 +96,22 @@
   <tr>
     <td width="50%" valign="top">
       <h3>ezo-platform</h3>
-      <p>Multi-persona spatial AI desktop assistant with FastAPI backend, Windows system-control commands, Groq/Gemini failover, and offline Ollama fallback.</p>
-      <p><code>Python</code> <code>FastAPI</code> <code>React</code> <code>Ollama</code></p>
+      <p>Spatial AI desktop assistant · Groq/Gemini failover · offline Ollama</p>
+      <p>
+        <img src="https://img.shields.io/badge/FastAPI-0d1117?style=flat-square&logo=fastapi&logoColor=009688" alt="FastAPI" />
+        <img src="https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=3776AB" alt="Python" />
+        <img src="https://img.shields.io/badge/Ollama-0d1117?style=flat-square&logo=ollama&logoColor=00FF66" alt="Ollama" />
+      </p>
       <a href="https://zohaibmadni.pages.dev/projects/ezo-platform"><img src="https://img.shields.io/badge/Project_Details-00E5FF?style=flat-square&logo=fastapi&logoColor=000" alt="Details"/></a>
     </td>
     <td width="50%" valign="top">
       <h3>CyberSaathi &amp; Digest</h3>
-      <p><b>CyberSaathi:</b> 100% local, offline English/Urdu phishing &amp; link checker.<br/><b>Digest:</b> Real-time SSE summarizer &amp; notes workspace with MongoDB sync.</p>
-      <p><code>JavaScript</code> <code>React</code> <code>MongoDB</code> <code>SSE</code></p>
+      <p><b>CyberSaathi:</b> Offline EN/UR phishing checker · <b>Digest:</b> SSE summarizer</p>
+      <p>
+        <img src="https://img.shields.io/badge/JavaScript-0d1117?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JS" />
+        <img src="https://img.shields.io/badge/React-0d1117?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+        <img src="https://img.shields.io/badge/MongoDB-0d1117?style=flat-square&logo=mongodb&logoColor=47A248" alt="MongoDB" />
+      </p>
       <a href="https://theprimezebii.github.io/CyberSaathi/"><img src="https://img.shields.io/badge/CyberSaathi_Live-00FF66?style=flat-square&logo=shield&logoColor=000" alt="CyberSaathi"/></a>
       <a href="https://zohaibmadni.pages.dev/projects/digest"><img src="https://img.shields.io/badge/Digest_Details-00E5FF?style=flat-square&logo=mongodb&logoColor=000" alt="Digest"/></a>
     </td>
@@ -130,31 +142,32 @@ flowchart LR
 
 ## `04 // LATEST_WRITEUPS`
 
-> Full archive &amp; briefings at **[zohaibmadni.pages.dev/blog](https://zohaibmadni.pages.dev/blog)**
-
-| Platform | Event | Briefing |
-| :--- | :--- | :--- |
-| ![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=flat-square&logo=tryhackme&logoColor=88CC14) | Advent of Cyber 2026 · Side Quests | [SQ10: Scaling of Mt. Ransummit](https://zohaibmadni.pages.dev/blog/writeups/tryhackme/advent-of-cyber-2026/side-quests/sq10-scaling-of-mt-ransummit) |
-| ![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=flat-square&logo=tryhackme&logoColor=88CC14) | Advent of Cyber 2026 · Side Quests | [SQ2: Box Office](https://zohaibmadni.pages.dev/blog/writeups/tryhackme/advent-of-cyber-2026/side-quests/sq2-box-office) |
-| ![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=flat-square&logo=tryhackme&logoColor=88CC14) | Advent of Cyber 2026 · Side Quests | [SQ1: The Unwinnable Game](https://zohaibmadni.pages.dev/blog/writeups/tryhackme/advent-of-cyber-2026/side-quests/sq1-the-unwinnable-game) |
-| ![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=flat-square&logo=tryhackme&logoColor=88CC14) | Advent of Cyber 2026 | [Day 24: The Queue at Reception (pingmynetwork)](https://zohaibmadni.pages.dev/blog/day-24-the-queue-at-reception-pingmynetwork) |
+<div align="center">
+  <a href="https://zohaibmadni.pages.dev/blog/writeups/tryhackme/advent-of-cyber-2026/side-quests/sq10-scaling-of-mt-ransummit">
+    <img src="https://img.shields.io/badge/THM_SQ10-Scaling_of_Mt._Ransummit-0d1117?style=for-the-badge&logo=tryhackme&logoColor=00FF66" alt="SQ10" />
+  </a>
+  <a href="https://zohaibmadni.pages.dev/blog/writeups/tryhackme/advent-of-cyber-2026/side-quests/sq2-box-office">
+    <img src="https://img.shields.io/badge/THM_SQ2-Box_Office-0d1117?style=for-the-badge&logo=tryhackme&logoColor=00E5FF" alt="SQ2" />
+  </a>
+  <a href="https://zohaibmadni.pages.dev/blog/writeups/tryhackme/advent-of-cyber-2026/side-quests/sq1-the-unwinnable-game">
+    <img src="https://img.shields.io/badge/THM_SQ1-The_Unwinnable_Game-0d1117?style=for-the-badge&logo=tryhackme&logoColor=00FF66" alt="SQ1" />
+  </a>
+  <a href="https://zohaibmadni.pages.dev/blog/day-24-the-queue-at-reception-pingmynetwork">
+    <img src="https://img.shields.io/badge/AOC_DAY_24-The_Queue_at_Reception-0d1117?style=for-the-badge&logo=tryhackme&logoColor=00E5FF" alt="Day 24" />
+  </a>
+</div>
 
 ---
 
-## `05 // EXPERIENCE_&_TRAINING`
+## `05 // EXPERIENCE_TIMELINE`
 
-<details>
-<summary><b>Click to expand Internships, Certifications &amp; Coursework</b></summary>
-<br/>
-
-- **IT Support &amp; Networking Intern — MGC Developments** *(Oct 2026 – Nov 2026)*
-  - Hardware, software, laptop, and printer troubleshooting; IT asset inventory documentation; LAN cabling &amp; internet connectivity support; ZKTeco attendance systems &amp; CCTV maintenance.
-- **Cybersecurity Intern — DevelopersHub** *(Apr 2025 – Jul 2025)*
-  - Nmap reconnaissance, port scanning, service enumeration, vulnerability assessment fundamentals, and Linux networking.
-- **Continuous Learning**
-  - PKCERT Endpoint Protection · Cisco Networking Academy (Ethical Hacking &amp; IoT) · Network Technician Career Path · PSEB Cybersecurity Bootcamp · Google Cybersecurity Curriculum.
-
-</details>
+```mermaid
+timeline
+    title Engineering & Security Path
+    2025 Apr - Jul : DevelopersHub : Cybersecurity Intern (Nmap · Enumeration · Linux)
+    2026 Oct - Nov : MGC Developments : IT Support & Networking Intern (LAN · Hardware · CCTV)
+    2026 - 2027    : GuardLoop FYP : MAPTA AI Red Team Agent & CTF Write-ups
+```
 
 ---
 
@@ -187,9 +200,9 @@ flowchart LR
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=theprimezebii&layout=compact&hide_border=true&bg_color=0d1117&title_color=00FF66&text_color=c9d1d9" height="145" alt="Top Languages" />
 </div>
 
+<div align="center">
+  <img src="https://raw.githubusercontent.com/theprimezebii/theprimezebii/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" width="100%" />
+</div>
+
 <!-- ==================== FOOTER ==================== -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:05080f,45:002b18,100:00FF66&height=100&section=footer" width="100%" alt="Footer Wave" />
-
-<p align="center">
-  <code>// Always open to entry-level offensive security, SOC, AppSec &amp; VDP collaborations</code>
-</p>
