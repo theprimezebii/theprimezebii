@@ -116,7 +116,7 @@ flowchart LR
     NET --> KALI["Kali Linux<br/>Nmap · Burp · Metasploit"]
     NET --> UBUNTU["Ubuntu Server 24.04.3<br/>OpenVAS / GVM"]
     NET --> TARGETS["Target Range<br/>Metasploitable 2 · Win11 Eval"]
-    KALI -->|Recon &amp; Exploitation| TARGETS
+    KALI -->|Recon and Exploitation| TARGETS
     UBUNTU -->|Vulnerability Scans| TARGETS
 
     style HOST fill:#0d1117,stroke:#00E5FF,color:#fff
