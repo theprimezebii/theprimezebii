@@ -1,26 +1,26 @@
 <!-- ==================== HEADER ==================== -->
 <div align="center">
-  <img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=2600&pause=900&color=00FF66&center=true&vCenter=true&width=720&lines=Zohaib+Madni+%2F%2F+Zolf;Offensive+Security+%C2%B7+CTF+Player;AI+%26+Full-Stack+Security+Builder](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=2600&pause=900&color=00FF66&center=true&vCenter=true&width=720&lines=Zohaib+Madni+%2F%2F+Zolf;Offensive+Security+%C2%B7+CTF+Player;AI+%26+Full-Stack+Security+Builder)" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=2600&pause=900&color=00FF66&center=true&vCenter=true&width=720&lines=Zohaib+Madni+%2F%2F+Zolf;Offensive+Security+%C2%B7+CTF+Player;AI+%26+Full-Stack+Security+Builder" alt="Typing SVG" />
 
   <p>
-    <a href="[https://zohaibmadni.pages.dev/](https://zohaibmadni.pages.dev/)">
-      <img src="[https://img.shields.io/badge/PORTFOLIO-zohaibmadni.pages.dev-00FF66?style=for-the-badge&logo=cloudflare&logoColor=000](https://img.shields.io/badge/PORTFOLIO-zohaibmadni.pages.dev-00FF66?style=for-the-badge&logo=cloudflare&logoColor=000)" alt="Portfolio" />
+    <a href="https://zohaibmadni.pages.dev/">
+      <img src="https://img.shields.io/badge/PORTFOLIO-zohaibmadni.pages.dev-00FF66?style=for-the-badge&logo=cloudflare&logoColor=000" alt="Portfolio" />
     </a>
-    <a href="[https://zohaibmadni.pages.dev/blog/writeups/tryhackme/advent-of-cyber-2026/side-quests/sq10-scaling-of-mt-ransummit](https://zohaibmadni.pages.dev/blog/writeups/tryhackme/advent-of-cyber-2026/side-quests/sq10-scaling-of-mt-ransummit)">
-      <img src="[https://img.shields.io/badge/LATEST_WRITE--UP-SQ10_Mt._Ransummit-00E5FF?style=for-the-badge&logo=tryhackme&logoColor=000](https://img.shields.io/badge/LATEST_WRITE--UP-SQ10_Mt._Ransummit-00E5FF?style=for-the-badge&logo=tryhackme&logoColor=000)" alt="Latest Writeup" />
+    <a href="https://zohaibmadni.pages.dev/blog/writeups/tryhackme/advent-of-cyber-2026/side-quests/sq10-scaling-of-mt-ransummit">
+      <img src="https://img.shields.io/badge/LATEST_WRITE--UP-SQ10_Mt._Ransummit-00E5FF?style=for-the-badge&logo=tryhackme&logoColor=000" alt="Latest Writeup" />
     </a>
-    <a href="[https://www.linkedin.com/in/zohaib-sec](https://www.linkedin.com/in/zohaib-sec)">
-      <img src="[https://img.shields.io/badge/LINKEDIN-zohaib--sec-0A66C2?style=for-the-badge&logo=linkedin&logoColor=fff](https://img.shields.io/badge/LINKEDIN-zohaib--sec-0A66C2?style=for-the-badge&logo=linkedin&logoColor=fff)" alt="LinkedIn" />
+    <a href="https://www.linkedin.com/in/zohaib-sec">
+      <img src="https://img.shields.io/badge/LINKEDIN-zohaib--sec-0A66C2?style=for-the-badge&logo=linkedin&logoColor=fff" alt="LinkedIn" />
     </a>
     <a href="mailto:theprimezebii@gmail.com">
-      <img src="[https://img.shields.io/badge/EMAIL-theprimezebii%40gmail.com-111827?style=for-the-badge&logo=gmail&logoColor=00FF66](https://img.shields.io/badge/EMAIL-theprimezebii%40gmail.com-111827?style=for-the-badge&logo=gmail&logoColor=00FF66)" alt="Email" />
+      <img src="https://img.shields.io/badge/EMAIL-theprimezebii%40gmail.com-111827?style=for-the-badge&logo=gmail&logoColor=00FF66" alt="Email" />
     </a>
   </p>
 
   <p>
-    <img src="[https://komarev.com/ghpvc/?username=theprimezebii&label=PROFILE+VIEWS&color=00FF66&style=flat-square](https://komarev.com/ghpvc/?username=theprimezebii&label=PROFILE+VIEWS&color=00FF66&style=flat-square)" alt="Profile Views" />
-    <img src="[https://img.shields.io/badge/STATUS-Open_to_Security_Roles_%26_VDPs-00E5FF?style=flat-square](https://img.shields.io/badge/STATUS-Open_to_Security_Roles_%26_VDPs-00E5FF?style=flat-square)" alt="Status" />
-    <img src="[https://img.shields.io/badge/LOCATION-Rawalpindi%2C_PK-111827?style=flat-square&logoColor=00FF66](https://img.shields.io/badge/LOCATION-Rawalpindi%2C_PK-111827?style=flat-square&logoColor=00FF66)" alt="Location" />
+    <img src="https://komarev.com/ghpvc/?username=theprimezebii&label=PROFILE+VIEWS&color=00FF66&style=flat-square" alt="Profile Views" />
+    <img src="https://img.shields.io/badge/STATUS-Open_to_Security_Roles_%26_VDPs-00E5FF?style=flat-square" alt="Status" />
+    <img src="https://img.shields.io/badge/LOCATION-Rawalpindi%2C_PK-111827?style=flat-square&logoColor=00FF66" alt="Location" />
   </p>
 </div>
 
@@ -115,14 +115,14 @@ platforms:
 ## Live Stats & Activity
 
 <div align="center">
-  <img src="[https://github-readme-stats.vercel.app/api?username=theprimezebii&show_icons=true&hide_border=true&bg_color=0d1117&title_color=00FF66&icon_color=00E5FF&text_color=c9d1d9&ring_color=00FF66](https://github-readme-stats.vercel.app/api?username=theprimezebii&show_icons=true&hide_border=true&bg_color=0d1117&title_color=00FF66&icon_color=00E5FF&text_color=c9d1d9&ring_color=00FF66)" height="155" alt="GitHub Stats" />
-  <img src="[https://streak-stats.demolab.com?user=theprimezebii&theme=tokyonight&hide_border=true&background=0d1117&ring=00FF66&fire=00E5FF&currStreakLabel=00FF66](https://streak-stats.demolab.com?user=theprimezebii&theme=tokyonight&hide_border=true&background=0d1117&ring=00FF66&fire=00E5FF&currStreakLabel=00FF66)" height="155" alt="GitHub Streak" />
+  <img src="https://github-readme-stats.vercel.app/api?username=theprimezebii&show_icons=true&hide_border=true&bg_color=0d1117&title_color=00FF66&icon_color=00E5FF&text_color=c9d1d9&ring_color=00FF66" height="155" alt="GitHub Stats" />
+  <img src="https://streak-stats.demolab.com?user=theprimezebii&theme=tokyonight&hide_border=true&background=0d1117&ring=00FF66&fire=00E5FF&currStreakLabel=00FF66" height="155" alt="GitHub Streak" />
   <br/>
-  <img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=theprimezebii&layout=compact&hide_border=true&bg_color=0d1117&title_color=00FF66&text_color=c9d1d9](https://github-readme-stats.vercel.app/api/top-langs/?username=theprimezebii&layout=compact&hide_border=true&bg_color=0d1117&title_color=00FF66&text_color=c9d1d9)" height="140" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=theprimezebii&layout=compact&hide_border=true&bg_color=0d1117&title_color=00FF66&text_color=c9d1d9" height="140" alt="Top Languages" />
 </div>
 
 <div align="center">
-  <img src="[https://github-readme-activity-graph.vercel.app/graph?username=theprimezebii&bg_color=0d1117&color=00E5FF&line=00FF66&point=FFFFFF&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=theprimezebii&bg_color=0d1117&color=00E5FF&line=00FF66&point=FFFFFF&area=true&hide_border=true)" alt="Contribution Graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=theprimezebii&bg_color=0d1117&color=00E5FF&line=00FF66&point=FFFFFF&area=true&hide_border=true" alt="Contribution Graph" />
 </div>
 
 ---
