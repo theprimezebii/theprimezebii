@@ -1,6 +1,5 @@
-<!-- ==================== HEADER ==================== -->
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=2600&pause=900&color=00FF66&center=true&vCenter=true&width=720&lines=Zohaib+Madni+%2F%2F+Zolf;Offensive+Security+%C2%B7+CTF+Player;AI+%26+Full-Stack+Security+Builder" alt="Typing SVG" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:003b22,100:00FF66&height=190&section=header&text=Zohaib%20Madni%20//%20Zolf&fontSize=44&fontColor=00FF66&animation=fadeIn&fontAlignY=38&desc=Offensive%20Security%20%C2%B7%20AI%20Red-Teaming%20%C2%B7%20Full-Stack%20Builder&descAlignY=62&descColor=00E5FF" alt="Banner" width="100%" />
 
   <p>
     <a href="https://zohaibmadni.pages.dev/">
@@ -20,24 +19,48 @@
   <p>
     <img src="https://komarev.com/ghpvc/?username=theprimezebii&label=PROFILE+VIEWS&color=00FF66&style=flat-square" alt="Profile Views" />
     <img src="https://img.shields.io/badge/STATUS-Open_to_Security_Roles_%26_VDPs-00E5FF?style=flat-square" alt="Status" />
-    <img src="https://img.shields.io/badge/LOCATION-Rawalpindi%2C_PK-111827?style=flat-square&logoColor=00FF66" alt="Location" />
+    <img src="https://img.shields.io/badge/LOCATION-Rawalpindi%2C_PK-111827?style=flat-square" alt="Location" />
   </p>
 </div>
 
-<!-- ==================== TERMINAL BIO ==================== -->
-<pre>
-zolf@prime:~$ cat profile.yml
+<table align="center" width="100%">
+  <tr>
+    <td width="56%" valign="top">
+      <pre>
+┌──(zolf@prime)-[~]
+└─$ neofetch --minimal
 
-name:       "Zohaib Madni (theprimezebii / Zolf)"
-education:  "B.S. Software Engineering @ UIIT, PMAS-AAUR (2023–2027) | CGPA 3.51"
-focus:      ["Offensive Security", "Web & Network Recon", "CTFs", "AI Red-Teaming"]
-community:  "Organizer @ ZOLF // NEXUS"
-platforms:
-  tryhackme:     "https://tryhackme.com/p/z0lf"
-  hackthebox:    "https://profile.hackthebox.com/profile/019c5d50-87bd-73ed-9dd1-f65d52c10ea5"
-  pingmynetwork: "https://pingmynetwork.com/profile/Z0lf"
-  writeups:      "https://zohaibmadni.pages.dev/blog"
-</pre>
+  OS:        Offensive Security · Red/Blue Ops
+  HOST:      UIIT, PMAS-AAUR (BSSE '27 · 3.51)
+  KERNEL:    GuardLoop (MAPTA AI Red Team FYP)
+  UPTIME:    MGC Developments · DevelopersHub
+  SHELL:     Python · TypeScript · Bash · SQL
+  CLUSTER:   ZOLF // NEXUS Community
+      </pre>
+    </td>
+    <td width="44%" valign="top">
+      <h4>⚡ Active Focus</h4>
+      <ul>
+        <li><b>Red Teaming &amp; CTFs</b> — TryHackMe &amp; HTB</li>
+        <li><b>AI Security Tooling</b> — RAG + OODA Agents</li>
+        <li><b>Vulnerability Recon</b> — Web &amp; Network Labs</li>
+        <li><b>Write-ups</b> — <a href="https://zohaibmadni.pages.dev/blog">zohaibmadni.pages.dev/blog</a></li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <a href="https://tryhackme.com/p/z0lf">
+    <img src="https://img.shields.io/badge/TryHackMe-z0lf-212C42?style=for-the-badge&logo=tryhackme&logoColor=88CC14" alt="TryHackMe" />
+  </a>
+  <a href="https://profile.hackthebox.com/profile/019c5d50-87bd-73ed-9dd1-f65d52c10ea5">
+    <img src="https://img.shields.io/badge/Hack_The_Box-theprimezebii-111927?style=for-the-badge&logo=hackthebox&logoColor=9FEF00" alt="Hack The Box" />
+  </a>
+  <a href="https://pingmynetwork.com/profile/Z0lf">
+    <img src="https://img.shields.io/badge/PingMyNetwork-Z0lf-0d1117?style=for-the-badge&logoColor=00E5FF" alt="PingMyNetwork" />
+  </a>
+</p>
 
 ---
 
@@ -69,11 +92,11 @@ platforms:
 ## Experience & Home Lab
 
 <details>
-<summary><b>Click to expand Experience, Internships & VMware Home Lab</b></summary>
+<summary><b>Click to expand Experience, Internships &amp; VMware Home Lab</b></summary>
 <br/>
 
-- **IT Support & Networking Intern — MGC Developments** *(Oct 2026 – Nov 2026)*
-  - Hardware/software/printer troubleshooting, IT asset inventory documentation, LAN cabling & connectivity support, ZKTeco attendance systems & CCTV maintenance.
+- **IT Support &amp; Networking Intern — MGC Developments** *(Oct 2026 – Nov 2026)*
+  - Hardware, software, laptop, and printer troubleshooting; IT asset inventory documentation; LAN cabling &amp; connectivity support; ZKTeco attendance systems &amp; CCTV maintenance.
 - **Cybersecurity Intern — DevelopersHub** *(Apr 2025 – Jul 2025)*
   - Nmap reconnaissance, port scanning, service enumeration, vulnerability assessment fundamentals, and Linux networking.
 - **Virtual Home Lab (`VMware Workstation`)**
@@ -87,7 +110,7 @@ platforms:
 
 <div align="center">
 
-**Security & Recon**  
+**Security &amp; Recon**  
 ![Nmap](https://img.shields.io/badge/Nmap-0d1117?style=for-the-badge&logo=kalilinux&logoColor=00E5FF)
 ![Burp Suite](https://img.shields.io/badge/Burp_Suite-0d1117?style=for-the-badge&logo=portswigger&logoColor=FF6633)
 ![Wireshark](https://img.shields.io/badge/Wireshark-0d1117?style=for-the-badge&logo=wireshark&logoColor=1679A7)
@@ -98,7 +121,7 @@ platforms:
 ![John](https://img.shields.io/badge/John_the_Ripper-0d1117?style=for-the-badge&logoColor=fff)
 ![tcpdump](https://img.shields.io/badge/tcpdump-0d1117?style=for-the-badge&logoColor=00E5FF)
 
-**Engineering & AI**  
+**Engineering &amp; AI**  
 ![Python](https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=3776AB)
 ![TypeScript](https://img.shields.io/badge/TypeScript-0d1117?style=for-the-badge&logo=typescript&logoColor=3178C6)
 ![Next.js](https://img.shields.io/badge/Next.js-0d1117?style=for-the-badge&logo=nextdotjs&logoColor=fff)
@@ -112,7 +135,7 @@ platforms:
 
 ---
 
-## Live Stats & Activity
+## Live Stats &amp; Activity
 
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=theprimezebii&show_icons=true&hide_border=true&bg_color=0d1117&title_color=00FF66&icon_color=00E5FF&text_color=c9d1d9&ring_color=00FF66" height="155" alt="GitHub Stats" />
@@ -125,8 +148,8 @@ platforms:
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=theprimezebii&bg_color=0d1117&color=00E5FF&line=00FF66&point=FFFFFF&area=true&hide_border=true" alt="Contribution Graph" />
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:003b22,100:00FF66&height=90&section=footer" alt="Footer" width="100%" />
 
 <p align="center">
-  <code>// Always open to entry-level offensive security, SOC, AppSec & VDP collaborations</code>
+  <code>// Always open to entry-level offensive security, SOC, AppSec &amp; VDP collaborations</code>
 </p>
