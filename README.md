@@ -284,10 +284,10 @@ flowchart LR
 ## `10 // TELEMETRY`
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=theprimezebii&show_icons=true&hide_border=true&bg_color=0d1117&title_color=00FF66&icon_color=00E5FF&text_color=c9d1d9&ring_color=00FF66" height="160" alt="GitHub Stats" />
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=theprimezebii&show_icons=true&hide_border=true&bg_color=0d1117&title_color=00FF66&icon_color=00E5FF&text_color=c9d1d9&ring_color=00FF66" height="160" alt="GitHub Stats" />
   <img src="https://streak-stats.demolab.com?user=theprimezebii&theme=tokyonight&hide_border=true&background=0d1117&ring=00FF66&fire=00E5FF&currStreakLabel=00FF66" height="160" alt="GitHub Streak" />
   <br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=theprimezebii&layout=compact&hide_border=true&bg_color=0d1117&title_color=00FF66&text_color=c9d1d9" height="145" alt="Top Languages" />
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=theprimezebii&layout=compact&hide_border=true&bg_color=0d1117&title_color=00FF66&text_color=c9d1d9" height="145" alt="Top Languages" />
 </div>
 
 <div align="center">
